@@ -1,0 +1,22 @@
+{
+    "name": "darker-solarized-light",
+    "displayName": "Darker Solarized Light",
+    "description": "Darker Solarized Light theme with lower contrast and reduced glare",
+    "version": "1.0.0",
+    "publisher": "custom",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Darker Solarized Light",
+                "uiTheme": "vs",
+                "path": "./themes/solarized-light-modified-color-theme.json"
+            }
+        ]
+    }
+}

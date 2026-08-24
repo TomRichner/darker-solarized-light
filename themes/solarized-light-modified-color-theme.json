@@ -1,0 +1,129 @@
+{
+    "name": "Darker Solarized Light",
+    "type": "light",
+    "colors": {
+        // Editor Surface & Typography
+        "editor.background": "#D1CBBC",
+        "editor.foreground": "#4D5E64",
+        "editorLineNumber.foreground": "#7B8E94",
+        "editorLineNumber.activeForeground": "#4D5E64",
+        "editorCursor.foreground": "#4D5E64",
+        "editor.selectionBackground": "#C2BCAD",
+        "editor.lineHighlightBackground": "#CAC4B555",
+        // Sidebar & Explorer List Highlights (Muted Contrast)
+        "sideBar.background": "#CAC4B5",
+        "sideBar.foreground": "#4D5E64",
+        "sideBarTitle.foreground": "#4D5E64",
+        "sideBarSectionHeader.background": "#C2BCAD",
+        "sideBarSectionHeader.foreground": "#4D5E64",
+        "list.activeSelectionBackground": "#BFB9AB",
+        "list.activeSelectionForeground": "#4D5E64",
+        "list.inactiveSelectionBackground": "#C7C1B2",
+        "list.inactiveSelectionForeground": "#4D5E64",
+        "list.hoverBackground": "#D1CBBC80",
+        "list.hoverForeground": "#4D5E64",
+        "list.focusBackground": "#BFB9AB",
+        "list.focusForeground": "#4D5E64",
+        "list.highlightForeground": "#268BD2",
+        // Activity Bar & Title Bar
+        "activityBar.background": "#C2BCAD",
+        "activityBar.foreground": "#4D5E64",
+        "activityBar.inactiveForeground": "#7B8E94",
+        "titleBar.activeBackground": "#CAC4B5",
+        "titleBar.activeForeground": "#4D5E64",
+        // Tabs & Panels
+        "editorGroupHeader.tabsBackground": "#CAC4B5",
+        "tab.activeBackground": "#D1CBBC",
+        "tab.activeForeground": "#4D5E64",
+        "tab.inactiveBackground": "#C2BCAD",
+        "tab.inactiveForeground": "#7B8E94",
+        "tab.hoverBackground": "#D1CBBC99",
+        "tab.unfocusedActiveBackground": "#CBC5B6",
+        "panel.background": "#D1CBBC",
+        "panel.border": "#C2BCAD",
+        "statusBar.background": "#CAC4B5",
+        "statusBar.foreground": "#4D5E64"
+    },
+    "tokenColors": [
+        {
+            "settings": {
+                "foreground": "#4D5E64"
+            }
+        },
+        {
+            "name": "Comments",
+            "scope": [
+                "comment",
+                "punctuation.definition.comment"
+            ],
+            "settings": {
+                "foreground": "#7B8E94",
+                "fontStyle": "italic"
+            }
+        },
+        {
+            "name": "Keywords & Storage",
+            "scope": [
+                "keyword",
+                "storage.type",
+                "storage.modifier"
+            ],
+            "settings": {
+                "foreground": "#859900"
+            }
+        },
+        {
+            "name": "Strings",
+            "scope": [
+                "string",
+                "string.quoted"
+            ],
+            "settings": {
+                "foreground": "#2AA198"
+            }
+        },
+        {
+            "name": "Functions & Methods",
+            "scope": [
+                "entity.name.function",
+                "support.function"
+            ],
+            "settings": {
+                "foreground": "#268BD2"
+            }
+        },
+        {
+            "name": "Variables & Parameters",
+            "scope": [
+                "variable",
+                "variable.parameter",
+                "variable.other"
+            ],
+            "settings": {
+                "foreground": "#4D5E64"
+            }
+        },
+        {
+            "name": "Constants & Numbers",
+            "scope": [
+                "constant.numeric",
+                "constant.language",
+                "constant.character"
+            ],
+            "settings": {
+                "foreground": "#D33682"
+            }
+        },
+        {
+            "name": "Classes & Types",
+            "scope": [
+                "entity.name.type",
+                "entity.name.class",
+                "support.class"
+            ],
+            "settings": {
+                "foreground": "#B58900"
+            }
+        }
+    ]
+}
